@@ -1,0 +1,227 @@
+/* ========== RESET ========== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ========== BACKGROUND ========== */
+body{
+    min-height:100vh;
+    background:
+        linear-gradient(145deg, rgba(0,0,0,0.65), rgba(0,0,0,0.55)),
+        url("img/SVG FOODS LOGO.jpg") center/cover no-repeat fixed;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+/* ========== MAIN CARD ========== */
+.card{
+    width:100%;
+    max-width:1200px;
+    background:rgba(240,248,244,0.92);
+    backdrop-filter:blur(14px);
+    border-radius:28px;
+    padding:42px 46px;
+    box-shadow:0 50px 120px rgba(0,0,0,0.55);
+    animation:fadeUp .6s ease;
+}
+
+@keyframes fadeUp{
+    from{opacity:0; transform:translateY(25px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* ========== TITLE ========== */
+h2{
+    text-align:center;
+    font-size:24px;
+    color:#1b5e20;
+    letter-spacing:.6px;
+    margin-bottom:36px;
+    position:relative;
+}
+
+h2::after{
+    content:"";
+    width:80px;
+    height:3px;
+    background:linear-gradient(to right,#66bb6a,#2e7d32);
+    position:absolute;
+    left:50%;
+    bottom:-10px;
+    transform:translateX(-50%);
+    border-radius:4px;
+}
+
+/* ========== GRID LAYOUT ========== */
+.form-grid{
+    display:grid;
+    grid-template-columns:1fr 1.15fr;
+    gap:40px;
+    align-items:flex-start;
+}
+
+/* ========== CUSTOMER SECTION ========== */
+.customer-box{
+    background:#ffffff;
+    padding:30px;
+    border-radius:22px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.12);
+}
+
+.customer-box label{
+    font-size:13px;
+    font-weight:600;
+    color:#2e7d32;
+    margin-bottom:6px;
+    display:block;
+}
+
+.customer-box input{
+    width:100%;
+    padding:14px 16px;
+    margin-bottom:20px;
+    border-radius:14px;
+    border:1px solid #d0d7dd;
+    font-size:14px;
+    outline:none;
+    transition:.25s;
+}
+
+.customer-box input:focus{
+    border-color:#2e7d32;
+    box-shadow:0 0 0 4px rgba(46,125,50,0.18);
+}
+
+/* ========== MILK SECTION ========== */
+.milk-section{
+    background:#f7fcf9;
+    padding:28px;
+    border-radius:22px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.12);
+}
+
+.milk-section h3{
+    text-align:center;
+    font-size:14px;
+    font-weight:600;
+    letter-spacing:1px;
+    color:#1b5e20;
+    margin-bottom:22px;
+}
+
+/* ========== MILK ROW (TABLE STYLE) ========== */
+.milk-row{
+    display:grid;
+    grid-template-columns:1.6fr 40px 90px;
+    align-items:center;
+    padding:14px 16px;
+    border-radius:14px;
+    margin-bottom:8px;
+    transition:.25s;
+}
+
+.milk-row:hover{
+    background:#e8f5e9;
+}
+
+.milk-row span{
+    font-size:14px;
+    color:#263238;
+    font-weight:500;
+}
+
+.milk-row input[type="checkbox"]{
+    transform:scale(1.25);
+    accent-color:#2e7d32;
+    cursor:pointer;
+}
+
+.milk-row input[type="number"]{
+    padding:8px;
+    border-radius:10px;
+    border:1px solid #cfd8dc;
+    text-align:center;
+    font-size:13px;
+}
+
+/* ========== CALCULATE BUTTON ========== */
+button{
+    width:100%;
+    margin-top:36px;
+    padding:18px;
+    border:none;
+    border-radius:18px;
+    background:linear-gradient(135deg,#2e7d32,#1b5e20);
+    color:#fff;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    letter-spacing:.5px;
+    box-shadow:0 18px 45px rgba(0,0,0,0.4);
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-2px);
+    box-shadow:0 28px 60px rgba(0,0,0,0.5);
+}
+
+/* ========== TOTAL BOX ========== */
+.total{
+    margin-top:24px;
+    padding:20px;
+    border-radius:18px;
+    background:linear-gradient(135deg,#e8f5e9,#f1f8f4);
+    text-align:center;
+    font-size:18px;
+    font-weight:700;
+    color:#1b5e20;
+    box-shadow:inset 0 0 12px rgba(0,0,0,0.08);
+}
+
+/* ========== ACTION BUTTONS ========== */
+.actions{
+    margin-top:26px;
+    display:flex;
+    gap:16px;
+}
+
+.btn{
+    flex:1;
+    padding:14px;
+    border-radius:14px;
+    font-size:14px;
+    font-weight:600;
+    text-align:center;
+    cursor:pointer;
+    border:none;
+}
+
+.back{
+    background:#37474f;
+    color:#fff;
+}
+
+.print{
+    background:#f9a825;
+    color:#fff;
+}
+
+/* ========== RESPONSIVE ========== */
+@media(max-width:950px){
+    .form-grid{
+        grid-template-columns:1fr;
+    }
+}
+
+/* ========== PRINT ========== */
+@media print{
+    body{background:#fff;}
+    button,.actions{display:none;}
+    .card{box-shadow:none;}
+}

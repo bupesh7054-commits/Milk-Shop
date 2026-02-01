@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Milk Shop | Daily Sales</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="DailySales.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🥛 Milk Shop Daily Sales</h1>
+
+    <div class="top-bar">
+        <input type="date" id="saleDate">
+        <div class="brand-buttons">
+            <button onclick="loadBrand('aavin')">Aavin</button>
+            <button onclick="loadBrand('chackra')">Chackra</button>
+        </div>
+    </div>
+
+    <table id="salesTable">
+        <thead>
+            <tr>
+                <th>Milk Name</th>
+                <th>Rate (₹)</th>
+                <th>Quantity</th>
+                <th>Total (₹)</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <div class="summary">
+        <h2>Grand Total : ₹ <span id="grandTotal">0</span></h2>
+        <button class="save-btn" onclick="saveSales()">Save Sales</button>
+        <button class="print-btn" onclick="window.print()">Print Bill</button>
+    </div>
+
+    <h2 class="history-title">📊 Sales History</h2>
+    <div id="history"></div>
+</div>
+
+<script src="DailySales.js"></script>
+</body>
+</html>

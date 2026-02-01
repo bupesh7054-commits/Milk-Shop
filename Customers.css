@@ -1,0 +1,225 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Times New Roman", Times, serif;
+}
+
+/* ================= BODY ================= */
+body {
+    background:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("img/SVG FOODS LOGO.jpg") center/cover no-repeat fixed;
+    padding: 25px;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ================= HEADER ================= */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    color: #2c3e50;
+}
+
+/* ================= PAGE ACTIONS ================= */
+.page-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.btn {
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    text-decoration: none;
+    transition: 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.back-btn {
+    background: #34495e;
+    color: #fff;
+}
+
+.back-btn:hover {
+    background: #2c3e50;
+}
+
+.print-btn {
+    background: #f39c12;
+    color: #fff;
+}
+
+.print-btn:hover {
+    background: #e67e22;
+}
+
+/* ================= ADD CUSTOMER ================= */
+.add-customer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.add-customer input,
+.add-customer select {
+    padding: 9px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: 0.2s;
+}
+
+.add-customer input:focus,
+.add-customer select:focus {
+    outline: none;
+    border-color: #27ae60;
+    box-shadow: 0 0 0 2px rgba(39,174,96,0.15);
+}
+
+.add-customer button {
+    background: linear-gradient(135deg, #27ae60, #2ecc71);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.add-customer button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(39,174,96,0.3);
+}
+
+/* ================= SEARCH CONTROLS ================= */
+.controls {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.controls input {
+    padding: 9px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    min-width: 200px;
+}
+
+/* ================= TABLE ================= */
+.table-wrapper {
+    overflow-x: auto;
+    border-radius: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+thead {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    color: #fff;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 15px;
+}
+
+tbody tr:hover {
+    background: #f7f9fb;
+}
+
+/* ================= STATUS DOT ================= */
+.status {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.active {
+    background: #27ae60;
+    box-shadow: 0 0 6px rgba(39,174,96,0.6);
+}
+
+.paused {
+    background: #e74c3c;
+    box-shadow: 0 0 6px rgba(231,76,60,0.6);
+}
+
+/* ================= EMPTY STATE ================= */
+tbody td[colspan] {
+    padding: 20px;
+    font-style: italic;
+    color: #777;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 22px;
+    }
+
+    .page-actions {
+        justify-content: center;
+    }
+
+    th, td {
+        font-size: 13px;
+        padding: 8px;
+    }
+}
+
+/* ================= PRINT ================= */
+@media print {
+    body {
+        background: #fff;
+        padding: 0;
+    }
+
+    .page-actions,
+    .add-customer,
+    .controls {
+        display: none !important;
+    }
+
+    .container {
+        box-shadow: none;
+        border-radius: 0;
+    }
+
+    table {
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Milk Shop | Customers</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="customers.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>👥 Customers</h1>
+
+    <!-- Add Customer -->
+    <div class="add-customer">
+        <input id="name" placeholder="Customer Name">
+        <input id="area" placeholder="Area">
+        <input id="phone" placeholder="Mobile Number">
+
+        <select id="brand">
+            <option value="Aavin">Aavin</option>
+            <option value="Chackra">Chackra</option>
+        </select>
+
+        <select id="milkType">
+            <option value="Blue">Blue</option>
+            <option value="Green">Green</option>
+            <option value="Orange">Orange</option>
+        </select>
+
+        <select id="delivery">
+            <option value="Morning">Morning</option>
+            <option value="Evening">Evening</option>
+            <option value="Both">Both</option>
+        </select>
+
+        <input type="date" id="startDate">
+        <input id="pending" type="number" placeholder="Pending ₹">
+
+        <select id="status">
+            <option value="active">Active</option>
+            <option value="paused">Paused</option>
+        </select>
+
+        <button onclick="addCustomer()">Add Customer</button>
+    </div>
+
+    <!-- Search & Filter -->
+    <div class="controls">
+        <input type="text" id="searchInput" placeholder="Search name or phone">
+        <input type="text" id="areaFilter" placeholder="Filter by area">
+    </div>
+
+    <!-- Table -->
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>Status</th>
+                    <th>Name</th>
+                    <th>Area</th>
+                    <th>Mobile</th>
+                    <th>Brand</th>
+                    <th>Milk Type</th>
+                    <th>Delivery</th>
+                    <th>Start Date</th>
+                    <th>Pending ₹</th>
+                </tr>
+            </thead>
+            <tbody id="customerTable"></tbody>
+        </table>
+    </div>
+
+    <div class="page-actions">
+  <a href="dashboard.html" class="btn back-btn">⬅ Back to Dashboard</a>
+  <button onclick="window.print()" class="btn print-btn">🖨 Print</button>
+</div>
+
+
+</div>
+
+
+<script src="customers.js"></script>
+</body>
+</html>

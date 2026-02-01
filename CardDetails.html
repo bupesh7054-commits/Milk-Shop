@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SVG Milks | Card Customer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="CardDetails.css">
+</head>
+
+<body>
+
+<div class="card">
+
+    <h2>Card Customer Details</h2>
+
+    <div class="form-grid">
+
+        <!-- LEFT : CUSTOMER DETAILS -->
+        <div class="customer-box">
+            <label>Customer Name</label>
+            <input type="text" placeholder="Enter customer name">
+
+            <label>Address</label>
+            <input type="text" placeholder="Enter address">
+
+            <label>Mobile Number</label>
+            <input type="text" placeholder="Enter mobile number">
+        </div>
+
+        <!-- RIGHT : MILK DETAILS -->
+        <div class="milk-section">
+            <h3>Milk Variety</h3>
+
+            <div class="milk-row">
+                <span>DM 200 (₹10)</span>
+                <input type="checkbox" class="item" data-price="10">
+                <input type="number" class="qty" placeholder="Qty" min="0">
+            </div>
+
+            <div class="milk-row">
+                <span>DM 500 (₹22)</span>
+                <input type="checkbox" class="item" data-price="22">
+                <input type="number" class="qty" placeholder="Qty" min="0">
+            </div>
+
+            <div class="milk-row">
+                <span>HSM 500 (₹24)</span>
+                <input type="checkbox" class="item" data-price="24">
+                <input type="number" class="qty" placeholder="Qty" min="0">
+            </div>
+
+            <div class="milk-row">
+                <span>FCM 250 (₹15)</span>
+                <input type="checkbox" class="item" data-price="15">
+                <input type="number" class="qty" placeholder="Qty" min="0">
+            </div>
+
+            <div class="milk-row">
+                <span>FCM 1 Ltr (₹60)</span>
+                <input type="checkbox" class="item" data-price="60">
+                <input type="number" class="qty" placeholder="Qty" min="0">
+            </div>
+
+            <div class="milk-row">
+                <span>FCM 200ml (₹10)</span>
+                <input type="checkbox" class="item" data-price="10">
+                <input type="number" class="qty" placeholder="Qty" min="0">
+            </div>
+        </div>
+
+    </div>
+
+    <button onclick="calculateTotal()">Calculate Total</button>
+
+    <div class="total">Total Amount : ₹ <span id="total">0</span></div>
+
+    <div class="actions">
+        <a href="Dashboard.html" class="btn back">⬅ Back</a>
+        <button onclick="window.print()" class="btn print">🖨 Print</button>
+    </div>
+
+</div>
+
+<script src="CardDetails.js"></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+
+body{
+    min-height:100vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)),
+        url("img/SVG\ FOODS\ LOGO.jpg") center/cover no-repeat fixed;
+    color:#fff;
+}
+
+
+nav{
+    height:70px;
+    display:flex;
+    align-items:center;
+    padding:0 40px;
+    background:rgba(255,255,255,0.25);
+    backdrop-filter:blur(10px);
+}
+
+.brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.brand img{
+    width:45px;
+}
+
+.brand span{
+    font-size:24px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight:600;
+    color:#fff;
+}
+
+
+.hero{
+    min-height:calc(100vh - 70px);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+}
+
+
+.brand-title{
+    font-size:72px;
+    font-weight:800;
+    letter-spacing:4px;
+    font-family: 'Times New Roman', Times, serif;
+   
+}
+
+.brand-title span{
+    color:#4CAF50; 
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.hero p{
+    margin-top:12px;
+    font-size:20px;
+    color:#e5ffe8;
+    font-weight:400;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+.dashboard-cards{
+    margin-top:55px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:32px;
+    width:100%;
+    max-width:850px;
+}
+
+
+.dash-card{
+    background:linear-gradient(
+        135deg,
+        rgba(76,175,80,0.15),
+        rgba(255,255,255,0.15)
+    );
+    backdrop-filter:blur(14px);
+    padding:32px;
+    border-radius:20px;
+    text-decoration:none;
+    color:#fff;
+    box-shadow:0 15px 40px rgba(0,0,0,.35);
+    transition:0.35s ease;
+    border:1px solid rgba(255,255,255,0.25);
+}
+
+.dash-card:hover{
+    transform:translateY(-8px) scale(1.03);
+    background:linear-gradient(
+        135deg,
+        rgba(76,175,80,0.45),
+        rgba(255,255,255,0.25)
+    );
+}
+
+
+.dash-card h3{
+    font-size:24px;
+    font-weight:600;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.dash-card span{
+    display:block;
+    margin-top:10px;
+    font-size:14px;
+    font-family: 'Times New Roman', Times, serif;
+    color:#eaffec;
+}

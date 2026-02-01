@@ -1,0 +1,132 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:url("img/SVG FOODS LOGO.jpg") center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+    overflow:hidden;
+}
+
+/* DARK + BLUR OVERLAY */
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.65);
+    backdrop-filter:blur(6px);
+    z-index:1;
+}
+
+/* LOGIN CARD */
+.login-card{
+    position:relative;
+    z-index:2;
+    width:100%;
+    max-width:380px;
+    background:rgba(255,255,255,0.18);
+    backdrop-filter:blur(18px);
+    padding:35px;
+    border-radius:18px;
+    box-shadow:0 20px 45px rgba(0,0,0,0.45);
+    color:#fff;
+}
+
+/* BRAND */
+.brand{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.brand span{
+    font-size:34px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.brand h2{
+    font-weight:600;
+    margin-top:5px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* TITLES */
+.login-card h1{
+    text-align:center;
+    margin-bottom:6px;
+    font-weight:600;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.login-card p{
+    text-align:center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size:14px;
+    opacity:0.85;
+    margin-bottom:28px;
+}
+
+/* INPUTS */
+.input-group{
+    margin-bottom:18px;
+}
+
+.input-group label{
+    font-size:13px;
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom:6px;
+    display:block;
+}
+
+.input-group input{
+    width:100%;
+    padding:12px 14px;
+    border-radius:10px;
+    border:none;
+    outline:none;
+    font-size:14px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* BUTTON */
+.login-btn{
+    width:100%;
+    padding:13px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(135deg,#4CAF50,#2e8b57);
+    color:#fff;
+    font-size:15px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.login-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* EXTRA LINKS */
+.extra{
+    display:flex;
+    justify-content:space-between;
+    font-size:13px;
+    font-family: 'Times New Roman', Times, serif;
+    margin-top:16px;
+}
+
+.extra a{
+    color:#b9ffcc;
+    text-decoration:none;
+}
+
+.extra a:hover{
+    text-decoration:underline;
+}
